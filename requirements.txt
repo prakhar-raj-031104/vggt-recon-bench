@@ -1,0 +1,6 @@
+numpy
+scipy
+opencv-python
+torch
+torchvision
+pytest
